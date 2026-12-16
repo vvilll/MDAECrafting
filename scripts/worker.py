@@ -1,3 +1,5 @@
+# Code comes from the feature extraction step 3 from https://github.com/evansi938/Project-33-Capstone/blob/main/feature_extraction/extract_22.ipynb to ensure consistency with feature engineering process
+
 import math
 import os
 import sys

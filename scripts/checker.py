@@ -1,3 +1,5 @@
+# Code is a slightly modfied version of the feature extraction step 5 from https://github.com/evansi938/Project-33-Capstone/blob/main/feature_extraction/extract_22.ipynb
+
 import torch
 from pathlib import Path
 import os

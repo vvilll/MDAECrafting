@@ -1,3 +1,5 @@
+# Code is a slightly modfied version of the feature extraction step 4 from https://github.com/evansi938/Project-33-Capstone/blob/main/feature_extraction/extract_22.ipynb to ensure consistency with feature engineering process
+
 from concurrent.futures import ThreadPoolExecutor
 import os
 from pathlib import Path
